@@ -156,7 +156,7 @@ document.documentElement.classList.add('js');
 addEventListener('load',()=>document.body.classList.add('ld'));
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const nav=$('#nav'),hero=$('.hero'),pg=$('#pg');let tk=0;
-addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;nav.classList.toggle('s',scrollY>40);pg.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';hero.style.setProperty('--p',Math.min(1,scrollY/hero.offsetHeight))})},{passive:true});
+addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;nav.classList.toggle('s',scrollY>40);if(scrollY<innerHeight*.5)all('.lk a').forEach(a=>a.classList.remove('on'));pg.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';hero.style.setProperty('--p',Math.min(1,scrollY/hero.offsetHeight))})},{passive:true});
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});all('.rv').forEach(e=>io.observe(e));
 const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(rm)return;e.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.25});all('video[data-v]').forEach(v=>vo.observe(v));
