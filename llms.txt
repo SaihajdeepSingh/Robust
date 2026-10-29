@@ -1,0 +1,24 @@
+# Robust Gym
+
+> Strength and cardio gym in Greenfield with a power-rack strength floor, a cardio zone and coached group training.
+
+## Hours
+- Monday to Saturday: 5:30 AM to 10:00 PM
+- Sunday: closed
+
+## What we offer
+- Strength floor: power racks, dumbbells, lifting platforms
+- Cardio zone: treadmills, bikes, rowers
+- Group training sessions
+
+## Memberships
+- 1 month: Rs 1,200
+- 3 months: Rs 3,000
+- 6 months: Rs 5,200
+- 1 year: Rs 9,000
+
+## Contact
+- Address: Plot 24, Main Market Road, Greenfield 140001
+- Phone / WhatsApp: +91 98765 43210
+
+(Sample details. Replace with real details before launch.)
